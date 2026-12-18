@@ -50,6 +50,11 @@ Impor file GPX rute lomba, dan Terrail menghitung target pace untuk setiap tanja
     <td align="center"><img src="docs/screenshots/17-jalur-ws.png" width="240"><br><sub>Jalur berwarna per segmen WS</sub></td>
     <td align="center"><img src="docs/screenshots/18-jalur-3d.png" width="240"><br><sub>Jalur 3D yang bisa diputar</sub></td>
   </tr>
+  <tr>
+    <td align="center"><img src="docs/screenshots/19-jelajah-3d.png" width="240"><br><sub>Layar penuh: zoom, titik KM, info elevasi</sub></td>
+    <td></td>
+    <td></td>
+  </tr>
 </table>
 
 <sub>Rute di tangkapan layar: GPX publik Siksorogo Lawu Ultra 120K 2026. Rekaman lari, HR, dan cadence di layar Hasil adalah contoh sintetis.</sub>
@@ -59,7 +64,7 @@ Impor file GPX rute lomba, dan Terrail menghitung target pace untuk setiap tanja
 ### Strategi
 - **Pace per medan.** Rute dibagi menjadi tanjakan curam, tanjakan, datar, turunan, dan turunan curam. Setiap medan punya target pace, rentang aman, porsi jarak, dan arahan seperti "jalan cepat (power hike)" atau "kendalikan laju, utamakan pijakan".
 - **Dasar pace bisa dipilih:** **Profil** (PB dan riwayat lomba di rute itu), **Hasil lari** (dipelajari dari rekaman lari yang sudah diimpor: seberapa cepat kamu di datar, tanjakan, dan turunan, lalu disesuaikan ke jarak lomba), atau **Atur sendiri** (pace datar plus gaya di tanjakan dan turunan, dari "kuat menanjak" sampai "banyak jalan", dari "hati-hati" sampai "berani").
-- **Jalur dan WS:** peta jalur dengan warna berbeda di setiap segmen antar-WS, nomor WS, dan legenda km per segmen. Ada juga tampilan **3D** dengan elevasi yang bisa diputar dengan menggeser.
+- **Jalur dan WS:** peta jalur dengan warna berbeda di setiap segmen antar-WS, nomor WS, dan legenda km per segmen. Ada juga tampilan **3D** dengan elevasi. Buka **layar penuh** untuk zoom (cubit), geser, putar dua jari, titik KM per 1/2/5/10 km, dan ketuk titik mana pun untuk melihat KM, elevasi, kemiringan, dan segmen WS-nya. Profil elevasi ada tepat di bawah peta.
 - **Sorotan rute:** bagian yang paling bisa dipush, tanjakan paling berat, turunan teknis, dan titik kritis bekal (sekitar 15 menit sebelum tanjakan besar), lengkap dengan rentang km, angka kunci, dan saran. Semuanya ditandai sebagai pita di grafik elevasi.
 - **Dengarkan tubuhmu:** pengingat bahwa rencana hanyalah panduan, dengan batas HR dari HR maks (misalnya jalan kalau HR di atas 85% di tanjakan) dan tanda bahaya yang perlu diwaspadai.
 - **Target finish.** Isi target, dan semua pace medan menyesuaikan supaya totalnya pas.
